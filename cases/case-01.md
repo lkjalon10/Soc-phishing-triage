@@ -1,6 +1,8 @@
-# Case 01: [Alert rule name, e.g. SOC282 Phishing Alert – Deceptive Mail Detected]
+# Case 01: [Alert rule name]
 
 **Verdict:** True Positive / False Positive | **Severity:** Low / Medium / High | **Escalated:** Yes / No
+
+**Source:** TryHackMe SOC Simulator, Introduction to Phishing (simulated)
 
 ## Summary
 One or two sentences: what happened and what I decided.
@@ -11,13 +13,13 @@ One or two sentences: what happened and what I decided.
 - Recipient:
 - Sender:
 - Subject:
-- Device action (allowed / blocked):
+- Firewall action (allowed / blocked):
 
 ## Investigation
-1. Header analysis: SPF / DKIM / DMARC results
-2. URL check: VirusTotal, URLScan (what each showed)
-3. Sender IP: AbuseIPDB result
-4. Attachment: hash + sandbox result
+1. Sender and message: what looked right or wrong (SPF / DKIM / DMARC if shown)
+2. URL or IP check: TryDetectThis result
+3. SIEM search: what I searched and what I found
+4. Attachment: name and hash, if there was one
 5. Did the user click? (log evidence)
 
 ## IOCs (defanged)
@@ -28,7 +30,7 @@ One or two sentences: what happened and what I decided.
 | IP | 203.0.113[.]45 |
 
 ## Containment
-What I did or would do: block the sender, purge the email, reset the password, isolate the host.
+What I would do: block the sender, purge the email, reset the password, isolate the host.
 
 ## MITRE ATT&CK
 T1566 – Phishing
